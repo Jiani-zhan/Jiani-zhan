@@ -2,8 +2,6 @@
 
 **A musician, a marketer, and a product builder walk into a bar. They’re all me.**
 
-At least that’s my theory. :)
-
 I’m endlessly curious about the world and have a habit of wanting to try a little bit of everything.
 
 This is my little corner of the internet where I turn random ideas, late-night thoughts, and the occasional “what if?” into things that actually work.

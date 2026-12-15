@@ -11,5 +11,3 @@ Some are useful. Some are just for fun. All of them started with curiosity.
 Currently exploring AI, product, and whatever catches my attention next. 🪄
 
 🎓 Cornell ’27 · NYU ’26
-
-[Marketing & GTM](https://portfolio-showcase-scarletzhan0724.replit.app/) · [AI & Operations](https://scarlet-ai-portfolio-copy.replit.app/) · [LinkedIn](https://www.linkedin.com/in/superscarlet/)

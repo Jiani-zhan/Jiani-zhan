@@ -1,12 +1,16 @@
 ## Hi, I’m Scarlet
 
-I studied music business at NYU and now study management at Cornell. A lot of my work starts with a question I first ran into while building a community for theatergoers: what happens after someone decides to try a product?
+My path to AI started in the music industry. Not exactly a straight line.
+
+I studied Music Business at NYU and now study Management at Cornell. I’m interested in the part of product marketing that starts before launch, when you’re still figuring out what would make someone change the way they work.
+
+At SA, that meant looking at how a supply chain team handled roughly 70 reports a day across nearly 100 WeChat groups. I worked with two Microsoft engineers to define and test how AI should match reports to orders. We brought daily manual work down from about 17 staff-hours to 10 minutes of review.
 
 [Marketing & GTM](https://portfolio-showcase-scarletzhan0724.replit.app/) · [AI & Operations](https://scarlet-ai-portfolio-copy.replit.app/) · [LinkedIn](https://www.linkedin.com/in/superscarlet/)
 
 ### [Recoup](https://github.com/dotimothy/personal-agents-hackathon) · Product design & frontend
 
-**When should an AI agent ask before it acts?** At a San Francisco hackathon, our team built a prototype for finding everyday savings. I designed the screen where users review the terms of a simulated gym cancellation before approving it. I also built a React and TypeScript walkthrough that leads into the interactive Saving Board.
+At a San Francisco hackathon, I co-built an AI agent prototype for everyday savings. I designed the approval screen for a simulated gym cancellation so users could check the terms before the agent acted. I also built the React and TypeScript walkthrough that takes users into the interactive Saving Board.
 
 [View my approval mockup](https://github.com/dotimothy/personal-agents-hackathon/blob/c5386e1faa5b907ba1f34586315220bdde4272ce/design/gym-cancellation.svg) · [See my frontend changes](https://github.com/dotimothy/personal-agents-hackathon/commit/255010a8177873cafe0a0f981276431b96d628e4)
 
